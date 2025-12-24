@@ -1,0 +1,15 @@
+# Ignore large datasets
+data/bluebook-for-bulldozers/
+data/*.csv
+data/*.zip
+data/*.7z
+
+# Ignore trained models
+models/*.pkl
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
